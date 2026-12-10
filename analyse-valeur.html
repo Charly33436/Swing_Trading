@@ -67,6 +67,14 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:var(-
 .sg-table tr:last-child td { border-bottom: 0; }
 #sg-pairs th:nth-child(2) { text-align: left; }
 .sg-pill { display: inline-block; padding: 0 .55em; border: 1px solid var(--color-border-line); border-radius: 999px; }
+.sg-pio-head { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 12px; }
+.sg-pio-badge { display: inline-flex; align-items: baseline; gap: 6px; padding: 6px 12px; border-radius: 10px; border: 1px solid var(--color-border-line); font-size: var(--cds-font-size-body); }
+.sg-pio-badge b { font-size: 1.5rem; line-height: 1; }
+.sg-pio-badge.hi { border-color: var(--color-ok); color: var(--color-ok); } .sg-pio-badge.mid { border-color: var(--color-warn); color: var(--color-warn); } .sg-pio-badge.lo { border-color: var(--color-bad); color: var(--color-bad); }
+.sg-pio-badge span.sg-pio-nm { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+.sg-pio td.ok { color: var(--color-ok); font-weight: 700; text-align: center; } .sg-pio td.ko { color: var(--color-bad); font-weight: 700; text-align: center; } .sg-pio td.nd { color: var(--color-fg-muted); text-align: center; }
+.sg-pio td.sg-left, .sg-pio th.sg-left { text-align: left; white-space: normal; min-width: 12rem; }
+.sg-pio small { color: var(--color-fg-muted); display: block; }
 .sg-ins { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: var(--cds-gap-md); }
 .sg-fp ul { margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
 .sg-fp li { position: relative; padding-left: 22px; font-size: var(--cds-font-size-body); line-height: 1.4; }
@@ -142,10 +150,19 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:var(-
     <header><h2>Comparables fondamentaux</h2><div class="sg-note"><span id="sg-comp-periode">—</span></div></header>
     <div class="sg-grid">
       <div class="sg-card sg-wide"><h3>Indicateurs opérationnels</h3><div class="sg-note">Chiffre d’affaires, croissance et marges sur 12 mois glissants. Dernière ligne : écart de la valeur avec la médiane de ses pairs, en points.</div>
-        <div class="sg-scroll"><table class="sg-table" id="sg-comp-oper" data-source="comp_oper" data-row-key="code"><thead><tr><th>Société</th><th>CA 12 m (M€)</th><th>Croiss. publiée S1</th><th>Croiss. organique S1</th><th>Marge brute</th><th>Marge op. courante</th><th>Marge nette</th></tr></thead><tbody></tbody></table></div></div>
+        <div class="sg-scroll"><table class="sg-table" id="sg-comp-oper" data-source="comp_oper" data-row-key="code"><thead><tr><th>Société</th><th>CA 12 m (M€)</th><th>Croiss. publiée</th><th>Croiss. organique</th><th>Marge brute</th><th>Marge op. courante</th><th>Marge nette</th></tr></thead><tbody></tbody></table></div></div>
       <div class="sg-card sg-wide"><h3>Multiples de valorisation</h3><div class="sg-note">Valeur d’entreprise (VE) et multiples sur 12 mois. Dernière ligne : prime ou décote de la valeur face à la médiane de ses pairs.</div>
         <div class="sg-scroll"><table class="sg-table" id="sg-comp-mult" data-source="comp_mult" data-row-key="code"><thead><tr><th>Société</th><th>Cours</th><th>Capitalisation (M€)</th><th>VE (M€)</th><th>VE / CA</th><th>VE / ROC</th><th>PER 12 m</th><th>Dette nette / ROC</th></tr></thead><tbody></tbody></table></div>
         <div class="sg-note" id="sg-comp-note"></div></div>
+    </div>
+  </section>
+
+  <section class="sg-sec" id="sg-pio" hidden>
+    <header><h2>Piotroski F-Score</h2><div class="sg-note">Neuf critères de santé financière, sur les comptes annuels (exercice N contre N-1).</div></header>
+    <div class="sg-card sg-wide">
+      <div class="sg-pio-head" id="sg-pio-head"></div>
+      <div class="sg-scroll"><table class="sg-table sg-pio" id="sg-pio-tab"><thead></thead><tbody></tbody></table></div>
+      <div class="sg-note" id="sg-pio-note"></div>
     </div>
   </section>
 
@@ -721,6 +738,42 @@ const $ = (s) => document.querySelector(s);
     drawTable($('#sg-comp-mult'), cm, [{ f: 'nom', left: true }, { f: 'cours', fmt: (v) => eur(v) }, { f: 'cap', fmt: whole }, { f: 've', fmt: whole }, { f: 've_ca', fmt: PR }, { f: 've_roc', fmt: PR }, { f: 'per', fmt: PR, alt: 'per_txt' }, { f: 'dette_roc', fmt: (v) => nf(v, 1) }]);
   }
 
+  function drawPio() {
+    const P = S('piotroski') || [], sec = $('#sg-pio');
+    if (sec) sec.hidden = !P.length;
+    if (!P.length) return;
+    const cos = []; P.forEach((r) => { if (!cos.find((c) => c.code === r.code)) cos.push(r); });
+    cos.sort((a, b) => (a.role === 'valeur' ? -1 : 1) - (b.role === 'valeur' ? -1 : 1));
+    const head = $('#sg-pio-head'); head.replaceChildren();
+    cos.forEach((c) => {
+      const sc = c.score, cls = sc >= 8 ? 'hi' : sc >= 3 ? 'mid' : 'lo', d = document.createElement('div');
+      d.className = 'sg-pio-badge ' + cls;
+      const b = document.createElement('b'); b.textContent = sc + '/' + c.nb_criteres;
+      const nm = document.createElement('span'); nm.className = 'sg-pio-nm'; nm.textContent = c.code + ' · ' + (c.nom || '');
+      d.append(b, nm); head.appendChild(d);
+    });
+    const tab = $('#sg-pio-tab'), th = tab.tHead, tb = tab.tBodies[0]; th.replaceChildren(); tb.replaceChildren();
+    const trh = document.createElement('tr');
+    const h0 = document.createElement('th'); h0.className = 'sg-left'; h0.textContent = 'Critère'; trh.appendChild(h0);
+    cos.forEach((c) => { const h = document.createElement('th'); h.colSpan = 2; h.style.textAlign = 'center'; h.textContent = c.code; trh.appendChild(h); });
+    th.appendChild(trh);
+    const fmtv = (v) => v === null || v === undefined ? 'n.d.' : (typeof v === 'number' ? v.toLocaleString('fr-FR', { maximumFractionDigits: Math.abs(v) < 10 ? 2 : (Math.abs(v) < 1000 ? 1 : 0) }) : String(v));
+    const libs = []; P.forEach((r) => { if (!libs.find((l) => l.n === r.n)) libs.push({ n: r.n, libelle: r.libelle, note: r.note }); });
+    libs.sort((a, b) => a.n - b.n).forEach((l) => {
+      const tr = document.createElement('tr'); const t0 = document.createElement('td'); t0.className = 'sg-left'; t0.textContent = l.n + '. ' + l.libelle;
+      if (l.note) { const sm = document.createElement('small'); sm.textContent = l.note; t0.appendChild(sm); }
+      tr.appendChild(t0);
+      cos.forEach((c) => {
+        const r = P.find((x) => x.code === c.code && x.n === l.n) || {};
+        const k = document.createElement('td'); k.className = r.ok === true ? 'ok' : r.ok === false ? 'ko' : 'nd'; k.textContent = r.ok === true ? '✔' : r.ok === false ? '✘' : 'n.d.';
+        const v = document.createElement('td'); v.style.color = 'var(--color-fg-muted)'; v.textContent = r.ok === null || r.ok === undefined ? '' : fmtv(r.val_n) + ' / ' + fmtv(r.val_n1);
+        tr.append(k, v);
+      });
+      tb.appendChild(tr);
+    });
+    const nt = $('#sg-pio-note'); nt.textContent = cos.map((c) => c.code + ' : exercice ' + c.exercice_n + ' (' + (c.devise || '') + ')').join(' · ') + '. Valeurs : exercice N / exercice N-1. 8-9 = très solide, 3-7 = intermédiaire, 0-2 = fragile. Le score mesure la tendance de la santé financière, pas le prix : ce n’est pas un avis d’achat.';
+  }
+
   function drawPoints() {
     const P = S('points') || [], sec = $('#sg-fp');
     if (sec) sec.hidden = !P.length;
@@ -732,7 +785,7 @@ const $ = (s) => document.querySelector(s);
 
   dash.onData(() => {
     fillMarks();
-    drawPerf(); drawCandles(); drawRel(); drawMois(); drawRsi(); drawBnpa(); drawFlocon(); drawCompChart(); drawTech(); drawTables(); drawComp(); drawPoints();
+    drawPerf(); drawCandles(); drawRel(); drawMois(); drawRsi(); drawBnpa(); drawFlocon(); drawCompChart(); drawTech(); drawTables(); drawComp(); drawPio(); drawPoints();
   });
 </script>
 </body></html>
