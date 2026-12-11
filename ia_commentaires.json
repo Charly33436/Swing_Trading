@@ -1,5 +1,80 @@
 {
   "blocs": {
+    "Etoiles": {
+      "date": "11/12/2026",
+      "items": [
+        {
+          "code": "SAN",
+          "valeur": "Sanofi",
+          "tendance": "Neutre",
+          "score": 3,
+          "commentaire": "Sanofi a présenté le 09/12 sa nouvelle feuille de route : portefeuille clinique ramené de 77 à 61 projets et environ 80 % de la R&D concentrés sur l'immunologie, les maladies rares et les vaccins, après un 3e trimestre en hausse de 14,3 % à taux constants et des objectifs 2026 relevés le 30/10. Le titre, à 98,33 € dans le fichier, a buté sur la résistance de 100,80 € touchée le 02/12, d'où sa place parmi les Etoiles pour sa valorisation modérée (environ 9 fois les bénéfices attendus). À surveiller : le rachat d'Insmed (41 Md$, annoncé fin novembre) pèsera sur le BPA 2027, attendu en léger recul, et Dupixent représente encore environ 41 % des ventes."
+        },
+        {
+          "code": "HO",
+          "valeur": "Thales",
+          "tendance": "Hausse",
+          "score": 4,
+          "commentaire": "Thales a franchi sa résistance de 239,70 € le 02/12, jour du détachement de l'acompte de 1,05 €, puis a gagné près de 11 % en une semaine pour atteindre 273,50 € dans le fichier, sur fond de livraison à la Marine nationale d'un centre de lutte anti-mines par drones le 03/12 et de neuf premiers mois 2026 qui avaient confirmé tous les objectifs (22/10). Les analystes restent majoritairement à l'achat, avec des objectifs relevés à 320 € et abaissés à 300 € ces derniers jours. À surveiller : le titre se rapproche de son record de 279,30 € après une hausse très rapide, avec un risque de prises de bénéfices."
+        },
+        {
+          "code": "AM",
+          "valeur": "Dassault Aviation",
+          "tendance": "Hausse",
+          "score": 4,
+          "commentaire": "Dassault Aviation a gagné environ 11,6 % en sept jours et 13,6 % sur un mois, avec un cours de 341,80 € autour du 10/12 et de 356,60 € dans le fichier, porté par les négociations de gré à gré en cours avec l'Inde pour 114 Rafale et par 12 Rafale livrés au premier semestre 2026 (contre 7 un an plus tôt). Le carnet de commandes était de 45,4 Md€ au 30/06. À surveiller : l'issue du contrat indien, non signé à ce stade, et un titre désormais très éloigné de ses moyennes mobiles (Rothschild Redburn a abaissé son objectif de 435 à 395 € le 01/12, tout en restant à l'achat)."
+        },
+        {
+          "code": "ODET",
+          "valeur": "Compagnie de l'Odet",
+          "tendance": "Neutre",
+          "score": 3,
+          "commentaire": "La Compagnie de l'Odet a publié un chiffre d'affaires de 2,58 Md€ à fin septembre 2026 (+21 % à périmètre et change constants, porté par Bolloré Energy), alors que son résultat net du premier semestre est tombé à 54 M€ contre 163 M€ et qu'un acompte sur dividende exceptionnel de 380 € par action (2,5 Md€) a été versé le 29/09. Elle a aussi racheté 114 millions d'actions Bolloré SE à 4,39 € (4,1 % du capital, 502 M€) ; le titre est à 1 146 € dans le fichier. À surveiller : la décote de holding et la sensibilité du cours aux distributions exceptionnelles."
+        },
+        {
+          "code": "RCO",
+          "valeur": "Rémy Cointreau",
+          "tendance": "Hausse",
+          "score": 3,
+          "commentaire": "Rémy Cointreau a publié le 25/11 un résultat opérationnel courant semestriel de 126,7 M€ (+7,8 % en organique) et relevé ses objectifs 2026-27 ; Berenberg et Jefferies ont relevé leurs objectifs de cours et le titre, à 59,70 € dans le fichier, a touché son plus haut de 250 séances (58,85 €) après un gain d'environ 24 % sur le trimestre. À surveiller : un plan social a été annoncé avec les comptes, et le secteur des spiritueux reste fragile à l'export, ce qui a déjà provoqué des reculs de 2 à 3 % en séance fin novembre."
+        },
+        {
+          "code": "CLARI",
+          "valeur": "Clariane",
+          "tendance": "Neutre",
+          "score": 3,
+          "commentaire": "Le 24/11, HLD Europe (27,2 %) et Crédit Agricole Assurances (25,9 %) ont annoncé agir de concert pour prendre le contrôle de Clariane, avec une offre publique d'achat simplifiée à 4,60 € par action (prime de 38,3 %), sans retrait de la cote et avec un accueil préliminaire favorable du conseil ; le titre a bondi d'environ 37 % en une semaine et vaut 4,65 € dans le fichier, au-dessus du prix évoqué. À surveiller : le cours est collé au prix de l'offre (Kepler Cheuvreux : objectif relevé à 4,60 €, avis conserver), l'avis de l'expert indépendant et le dépôt officiel restent à venir, et les dividendes seraient suspendus plusieurs exercices selon la presse."
+        },
+        {
+          "code": "PAT",
+          "valeur": "Patrimoine et Commerce",
+          "tendance": "Neutre",
+          "score": 3,
+          "commentaire": "Patrimoine et Commerce a publié le 08/10 des loyers bruts de 45,4 M€ sur neuf mois (+5 %, stables à périmètre constant), après un résultat net récurrent 2025 de 33,4 M€ (+8,8 %), un actif net réévalué de 31,4 € par action et un dividende de 1,40 €. À 23,90 € dans le fichier, le titre se paie environ 24 % sous cet actif net, d'où sa place parmi les Etoiles. À surveiller : un titre très peu liquide (quelques milliers de titres échangés par séance) et un endettement net de 385,5 M€ (LTV de 42,7 % fin 2025) ; je n'ai pas trouvé d'actualité plus récente que le 08/10."
+        },
+        {
+          "code": "AF",
+          "valeur": "Air France-KLM",
+          "tendance": "Hausse",
+          "score": 4,
+          "commentaire": "Air France-KLM a annoncé le 03/12 son futur nom, Aravel Group (vote en assemblée le 14/04/2027), l'intégration de SAS prévue en 2027 et la prolongation de Benjamin Smith pour quatre ans ; Morgan Stanley (objectif relevé de 14,90 à 19 €) et UBS ont relevé leurs avis, et le titre a touché 15 € les 03 et 04/12 avant de valoir 16,25 € dans le fichier. Sur neuf mois, le chiffre d'affaires est de 26,7 Md€ (+7,5 %) et le résultat net de 775 M€, avec un rachat d'actions de 1 Md€ en cours. À surveiller : la hausse de 16,25 € depuis le 04/12 n'a pas de catalyseur identifié dans mes recherches, et la valeur reste très sensible au prix du kérosène."
+        },
+        {
+          "code": "SAF",
+          "valeur": "Safran",
+          "tendance": "Hausse",
+          "score": 4,
+          "commentaire": "Safran a franchi 312,70 € le 03/12 après la signature d'un protocole d'accord pour racheter le bloc de contrôle de Theon à 47 € par action (prime de 62 %) ; BofA a relevé son objectif à 417 € (achat) et le titre est à 325,40 € dans le fichier, après un rachat d'actions de 375 M€ exécuté et une annulation d'actions le 09/12. À surveiller : le cours reste à environ 10 % de son record de 361,90 € d'août, et les résultats annuels sont attendus le 09/02/2027."
+        },
+        {
+          "code": "ORA",
+          "valeur": "Orange",
+          "tendance": "Hausse",
+          "score": 3,
+          "commentaire": "Orange est devenu le 02/12 partenaire fondateur des Jeux olympiques d'hiver Alpes 2030 (environ 6 000 km de fibre à déployer) et a détaché le 01/12 un acompte de 0,30 € par action, payé le 03/12 ; à 15,83 € dans le fichier, le titre a repris la résistance de 15,62 € qui l'avait stoppé mi-novembre, avec un gain d'environ 4,5 % sur un mois. À surveiller : le rendement tient à un dividende élevé, l'objectif moyen des analystes tournait autour de 16,10 € cette année, et le marché des télécoms européens reste sous pression."
+        }
+      ]
+    },
     "Les valeurs qui montent": {
       "date": "04/12/2026",
       "items": [
@@ -344,81 +419,6 @@
           "tendance": "Hausse",
           "score": 3,
           "commentaire": "ABC Arbitrage (5,88 €) a dégagé au 1er semestre 2026 un résultat net part du groupe de 26,0 M€ (+47 %), un produit de l'activité courante de 51,0 M€ (+40 %), un BNPA de 0,44 € et un ROE annualisé de 27,4 %, soutenus d'après la presse par un épisode de stress sur les marchés. Il est dans le bloc grâce à ces résultats et à un acompte sur dividende de 0,20 € par action. À surveiller : le détachement le 24/11 (paiement le 11/12) et la fragilité de ces résultats si la volatilité retombe."
-        }
-      ]
-    },
-    "Les valeurs qui montent (30/10)": {
-      "date": "30/10/2026",
-      "items": [
-        {
-          "code": "NK",
-          "valeur": "Imerys",
-          "tendance": "Hausse",
-          "score": 3,
-          "commentaire": "Imerys (25,34 € dans le fichier) prolonge son rebond depuis les 22,4 € de la mi-septembre, porté par des résultats semestriels meilleurs que prévu (EBITDA ajusté de 290 M€, +10 % à change constant, marge de 16,6 %) et un objectif 2026 d'EBITDA de 550 à 580 M€. Il figure dans le bloc grâce à ce regain de momentum après le bond de près de 10 % du 30 juillet. À surveiller : les résultats du 3e trimestre, attendus le 29/10 après Bourse, dont je n'ai pas retrouvé le détail, et la clause « hors dégradation notable de la conjoncture » de la guidance."
-        },
-        {
-          "code": "SCR",
-          "valeur": "SCOR",
-          "tendance": "Hausse",
-          "score": 3,
-          "commentaire": "SCOR (34,56 €) évolue près de l'objectif moyen des analystes, autour de 34 €, après un 2e trimestre supérieur aux attentes (résultat net ajusté de 188 M€ contre environ 150 M€ attendus, ROE ajusté de 18 %) et un ratio combiné P&C de 79,5 %. Il est dans le bloc grâce à une hausse régulière soutenue par la solidité du bilan (solvabilité de 220 % au 1er trimestre) et une faible sinistralité. À surveiller : le détail des résultats du 3e trimestre publiés le 30/10, que je n'ai pas pu consulter, la baisse du résultat L&H (49 M€ au 2e trimestre contre 118 M€ un an plus tôt) et le recul des prix en réassurance dommages."
-        },
-        {
-          "code": "TTE",
-          "valeur": "TotalEnergies",
-          "tendance": "Hausse",
-          "score": 4,
-          "commentaire": "TotalEnergies (85,43 €) gagne plus de 10 % depuis juillet (environ 76 €), soutenu par un Brent resté élevé (103,8 $ de moyenne au 2e trimestre), une marge de raffinage européenne de 33,2 $/b au 3e trimestre contre 13,5 $ au 2e, et un 3e acompte de dividende de 0,90 € (+5,9 %). Le groupe a aussi annoncé le 28/10 l'acquisition de 25 % dans 26 actifs d'exploration opérés par Chevron. À surveiller : la durabilité des marges de raffinage et des prix du brut, liés aux tensions au Moyen-Orient (détroit d'Ormuz), et le détail des résultats du 3e trimestre du 29/10, que je n'ai pas retrouvé."
-        },
-        {
-          "code": "ARAMI",
-          "valeur": "Aramis",
-          "tendance": "Hausse",
-          "score": 2,
-          "commentaire": "Aramis Group (3,81 €) rebondit d'environ 9 % depuis les 3,50 € du 22/10, mais le fond reste difficile : chiffre d'affaires du 3e trimestre de 559,2 M€ (-5,4 %), volumes B2C en recul de 2,7 % et objectifs 2026 abaissés en mai (au moins 110 000 véhicules B2C, EBITDA ajusté de 35 à 45 M€). Il est dans le bloc pour ce rebond avec volumes, pas pour une amélioration des fondamentaux. À surveiller : les résultats annuels du 25/11 et la capacité à tenir la guidance dans un marché des véhicules pré-immatriculés dégradé."
-        },
-        {
-          "code": "IPN",
-          "valeur": "Ipsen",
-          "tendance": "Hausse",
-          "score": 4,
-          "commentaire": "Ipsen (157,60 €) a relevé le 22/10 ses objectifs 2026 pour la seconde fois : croissance d'environ 23 % à change constant (contre plus de 20 %) et marge opérationnelle d'environ 39 %, après des ventes de 3 364 M€ sur 9 mois (+24,6 % à change constant) tirées par les Maladies rares (près de +100 %). Le titre est dans le bloc grâce à cette dynamique de résultats exceptionnellement forte. À surveiller : l'écart avec le plus haut sur 52 semaines (174 €, relevé en août) et un objectif moyen des analystes proche de 163 € à cette date, qui laisse un potentiel limité."
-        },
-        {
-          "code": "AI",
-          "valeur": "Air Liquide",
-          "tendance": "Hausse",
-          "score": 3,
-          "commentaire": "Air Liquide (180,90 €) affiche un 1er semestre solide (ventes de 13,83 Md€, +2,6 % en comparable, accélération à +3,5 % au 2e trimestre) et des objectifs 2026 confirmés. Il figure dans le bloc grâce à une progression régulière, portée par l'Électronique, la Santé et l'intégration de DIG Airgas. À surveiller : le chiffre d'affaires du 3e trimestre (consensus autour de +3 % en comparable), dont je n'ai pas retrouvé la publication, et la faiblesse de la Grande Industrie en Europe observée au 1er trimestre."
-        },
-        {
-          "code": "AMUN",
-          "valeur": "Amundi",
-          "tendance": "Hausse",
-          "score": 4,
-          "commentaire": "Amundi (91,15 €) reste porté par des résultats records au 2e trimestre (résultat net ajusté de 431 M€, +29 %, collecte nette de 24,4 Md€, encours de 2 581 Md€) et par une plus-value d'environ 300 M€ liée à l'introduction en Bourse de SBI Funds Management, à comptabiliser au 3e trimestre. Il est dans le bloc grâce à ce momentum fondamental, même si le cours reste sous les 94-97 € touchés fin juillet. À surveiller : les résultats du 3e trimestre, dont je n'ai pas retrouvé la publication, les sorties de clientèle institutionnelle (-7 Md€ au 2e trimestre) et l'échéance du contrat de distribution UniCredit en juillet 2027."
-        },
-        {
-          "code": "DSY",
-          "valeur": "Dassault Systèmes",
-          "tendance": "Hausse",
-          "score": 3,
-          "commentaire": "Dassault Systèmes (25,26 €) rebondit après un 3e trimestre supérieur aux attentes (chiffre d'affaires de 1 552 M€, +5 % à change constant, marge opérationnelle IFRS de 22,3 % contre 18,6 %) et un relèvement des objectifs 2026 (chiffre d'affaires de 6 399 à 6 459 M€, +4 à 5 %) avec l'intégration d'ArisGlobal. Il est dans le bloc après avoir cédé jusqu'à 2 % le 28/10 malgré ces annonces puis repris du terrain, mais il reste bien sous son plus haut sur 52 semaines (30,36 €) après la chute de 19 % de février. À surveiller : la capacité à relancer la croissance dans un contexte difficile pour les éditeurs de logiciels et la digestion de l'acquisition d'ArisGlobal."
-        },
-        {
-          "code": "BAIN",
-          "valeur": "Société des Bains de Mer",
-          "tendance": "Hausse",
-          "score": 3,
-          "commentaire": "La Société des Bains de Mer (147 €) évolue sur des plus hauts annuels, portée par un chiffre d'affaires de 271,3 M€ au 1er trimestre 2026/27 (+11 %, jeux +16 %), un été en hausse de 8 % et un exercice 2025/26 record (861,6 M€, résultat net part du groupe de 112,9 M€). Il est dans le bloc grâce à cette dynamique hôtelière et jeux. À surveiller : la valorisation (PER d'environ 30, cours au-dessus de l'objectif de 141 € d'un seul analyste), le caractère aléatoire des jeux (aucune prévision annuelle) et la faible liquidité du titre."
-        },
-        {
-          "code": "MAU",
-          "valeur": "Maurel & Prom",
-          "tendance": "Neutre",
-          "score": 3,
-          "commentaire": "Maurel & Prom (8,14 €) consolide autour de 8,1-8,2 € depuis début octobre après une forte envolée en début d'année, avec un chiffre d'affaires de 574 M$ sur 9 mois (+17 %, prix de vente moyens +40 %) et une production en hausse de 10 % au 3e trimestre par rapport au 2e. Il est dans le bloc pour ses résultats en forte progression (résultat net semestriel de 191 M$, +78 %), mais la tendance du cours est surtout latérale. À surveiller : l'évolution du prix du pétrole, la finalisation de l'acquisition des actifs Gran Tierra (Colombie et Équateur) et le refinancement attendus au 4e trimestre."
         }
       ]
     }
