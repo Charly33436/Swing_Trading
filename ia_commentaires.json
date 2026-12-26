@@ -1,6 +1,81 @@
 {
   "blocs": {
     "Les valeurs qui montent": {
+      "date": "24/12/2026",
+      "items": [
+        {
+          "code": "ATEME",
+          "valeur": "Ateme",
+          "tendance": "Hausse",
+          "score": 4,
+          "commentaire": "Ateme gagne environ 15 % depuis le 16/12 (13,45 €) et cote 15,45 € dans le fichier, tout près de son plus haut d'un an (15,70 €), d'où sa place dans le bloc. Le chiffre d'affaires du 3e trimestre 2026 progressait de 18 % à 24,6 M€, et un partenariat avec Lenovo dans la vidéo sportive a été annoncé le 08/12. À surveiller : l'objectif moyen des analystes, à 18,15 €, ne repose que sur deux avis, et l'EBITDA de 15 M€ visé pour 2026 reste à confirmer."
+        },
+        {
+          "code": "VIL",
+          "valeur": "Viel & Cie",
+          "tendance": "Hausse",
+          "score": 4,
+          "commentaire": "Viel & Cie enchaîne les plus hauts : 22,55 € le 18/12, puis 23,10 € dans le fichier, soit environ un tiers de hausse depuis le début de l'année. Le chiffre d'affaires des neuf premiers mois 2026 atteint 1 020,4 M€ (+7,2 %, et +10,2 % à changes constants), dont 324,4 M€ au 3e trimestre (+8,7 %). À surveiller : les effets de change, la dépendance à l'activité des marchés et les faibles volumes échangés, qui peuvent amplifier un repli."
+        },
+        {
+          "code": "VMX",
+          "valeur": "Verimatrix",
+          "tendance": "Neutre",
+          "score": 2,
+          "commentaire": "Verimatrix rebondit d'environ 11 % depuis le 18/12 (0,274 €) à 0,304 € dans le fichier, sans annonce récente identifiée. Au 3e trimestre 2026, l'activité Anti-Piracy a progressé de 20 % à 10,4 M$, et la dette a été renégociée avec une échéance repoussée à 2029. À surveiller : la dette nette de 16,8 M$ à fin juin, élevée pour une capitalisation d'environ 27 M€, la forte volatilité du titre et les résultats annuels du 11/03/2027."
+        },
+        {
+          "code": "ASY",
+          "valeur": "Assystem",
+          "tendance": "Hausse",
+          "score": 3,
+          "commentaire": "Assystem est passé d'un plus bas de 34,15 € le 23/11 à 45 € dans le fichier, après cinq séances de hausse consécutives, sans annonce identifiée qui explique ce mouvement. Sur neuf mois 2026, le chiffre d'affaires atteint 492,1 M€ (+2,8 % en organique), porté par le nucléaire (+7,7 %, 81 % de l'activité), et le groupe vise une marge d'environ 7 % sur l'année. À surveiller : une hausse très rapide, un objectif moyen des analystes désormais proche (47,68 €) et le recul de l'international (-2,4 %)."
+        },
+        {
+          "code": "MTU",
+          "valeur": "Manitou",
+          "tendance": "Hausse",
+          "score": 3,
+          "commentaire": "Manitou reste dans le bloc une deuxième semaine : 22,45 € dans le fichier, soit +5 % depuis le 18/12. Le chiffre d'affaires des neuf premiers mois 2026 progresse de 12,3 % à 2,069 Md€, les perspectives annuelles ont été confirmées le 29/10, et la famille Braud a signé un engagement de conservation de ses titres, annoncé le 10/12. À surveiller : le chiffre d'affaires du 4e trimestre, attendu le 28/01/2027, et la résistance autour de 24 €."
+        },
+        {
+          "code": "LBIRD",
+          "valeur": "Lumibird",
+          "tendance": "Neutre",
+          "score": 3,
+          "commentaire": "Thales négocie le rachat de Lumibird à 30,10 € par action, dont 11,34 € de dividende exceptionnel, plus d'éventuels compléments de prix allant jusqu'à 2,56 €. Le titre, à 28,55 € dans le fichier, évolue donc peu et reste sous ce prix, car l'opération n'est pas encore définitive. À surveiller : la vente de la division médicale à IPG Photonics, attendue d'ici fin 2026 et dont dépend l'offre ; l'achat du bloc majoritaire est visé au 2e trimestre 2027, et un échec ferait probablement chuter le cours."
+        },
+        {
+          "code": "QDT",
+          "valeur": "Quadient",
+          "tendance": "Hausse",
+          "score": 3,
+          "commentaire": "Quadient gagne environ 21 % en un mois, à 16,36 € dans le fichier, malgré un chiffre d'affaires du 3e trimestre en recul de 3,2 % en organique à 219 M€, publié le 01/12. Le marché semble retenir la croissance du Digital (+5 %), la vente des consignes au Royaume-Uni pour 65 M€ et les objectifs 2026 confirmés. À surveiller : la baisse du Courrier (-7 % en organique, 145 M€), qui pèse encore pour deux tiers des ventes."
+        },
+        {
+          "code": "JCQ",
+          "valeur": "Jacquet Metals",
+          "tendance": "Hausse",
+          "score": 4,
+          "commentaire": "Jacquet Metals progresse d'environ 9 % depuis le 17/12 (21,20 €), à 23,15 € dans le fichier. Sur neuf mois 2026, le résultat net atteint 34 M€ contre 9 M€ un an plus tôt et l'EBITDA courant 95 M€ contre 71 M€, pour un chiffre d'affaires de 1 479 M€ (+3,7 %) ; le groupe rachète aussi ses propres actions. À surveiller : la demande industrielle en Europe, les prix des métaux, le plus haut d'un an à 25,40 € et les résultats annuels attendus en mars 2027."
+        },
+        {
+          "code": "FGA",
+          "valeur": "Figeac Aéro",
+          "tendance": "Hausse",
+          "score": 3,
+          "commentaire": "Figeac Aéro a publié le 08/12 un chiffre d'affaires semestriel record de 230,9 M€ (+8,9 % en organique) et un EBITDA courant de 33,8 M€ (+16,6 % en organique), avec des objectifs annuels confirmés et un carnet de commandes de 5,1 Md€. Le titre remonte à 11,96 € dans le fichier, soutenu par la hausse des cadences aéronautiques. À surveiller : la dette nette, montée à 302,3 M€, le résultat net encore négatif et un second semestre qui doit rattraper les retards du 2e trimestre."
+        },
+        {
+          "code": "ABNX",
+          "valeur": "Abionyx Pharma",
+          "tendance": "Neutre",
+          "score": 2,
+          "commentaire": "Abionyx a bondi de 13 % le 24/12, à 1,54 € dans le fichier, soit environ +19 % depuis le 18/12, après un plus bas d'un an le 21/12 ; aucune annonce identifiée n'explique ce rebond, et le titre perd encore plus de la moitié de sa valeur sur un an. La trésorerie s'élevait à 22,3 M€ à fin septembre, contre 26,9 M€ à fin juin, avec un financement que la société estime assuré jusqu'au 4e trimestre 2028. À surveiller : l'essai RACERS 2 dans le choc septique, l'absence de revenus issus des médicaments et la dilution liée au financement obligataire."
+        }
+      ]
+    },
+    "Les valeurs qui montent (18/12)": {
       "date": "18/12/2026",
       "items": [
         {
@@ -344,81 +419,6 @@
           "tendance": "Neutre",
           "score": 2,
           "commentaire": "Chiffre d'affaires de 68,1 M€ sur neuf mois de l'exercice (+3,7 %), avec un T3 quasi stable (+0,6 % à 23,0 M€) et un objectif annuel de 89 à 90 M€ ; la hausse vient des loyers (+2,4 %) et de nouvelles mises en service. Le cours est de 159 € dans le fichier, mais je n'ai pas trouvé d'actualité récente expliquant son mouvement ni de donnée sur sa dernière variation. À surveiller : les investisseurs immobiliers restant attentistes et les résultats annuels de l'exercice clos au 30/09."
-        }
-      ]
-    },
-    "Les valeurs qui montent (13/11)": {
-      "date": "13/11/2026",
-      "items": [
-        {
-          "code": "ATEME",
-          "valeur": "ATEME",
-          "tendance": "Hausse",
-          "score": 4,
-          "commentaire": "Chiffre d'affaires du T3 2026 de 24,6 M€ (+18 %, +15 % à périmètre comparable), +19 % sur 9 mois grâce à l'Amérique du Nord (+36 %). Le revenu récurrent mensuel atteint 3,31 M€ en octobre (+21 % sur un an) et les objectifs sont confirmés (EBITDA de 15 M€ en 2026, 22 M€ visés en 2027), ce qui explique la hausse avec volumes à 14,30 €. À surveiller : la tenue de l'objectif d'EBITDA 2026 et la trésorerie, non détaillée dans la publication."
-        },
-        {
-          "code": "VMX",
-          "valeur": "VERIMATRIX",
-          "tendance": "Neutre",
-          "score": 2,
-          "commentaire": "T3 2026 en reprise : chiffre d'affaires Anti-Piracy de 10,4 M$ (+20 %), mais 31,6 M$ sur 9 mois (-3 %), après la cession de la ligne XTD en février. Objectifs 2026 confirmés (croissance de 5 % et EBITDA Anti-Piracy supérieur à 3 M$), et le titre rebondit autour de 0,32 €, sur une valeur très petite et volatile. À surveiller : la part du récurrent tombée à 69 % (78 % un an plus tôt), la maintenance en baisse de 13 % et l'absence d'information sur la dette et la trésorerie."
-        },
-        {
-          "code": "ADOC",
-          "valeur": "ADOCIA",
-          "tendance": "Hausse",
-          "score": 3,
-          "commentaire": "Aucun chiffre d'affaires au T3 2026 (406 k€ un an plus tôt) et trésorerie de 8,4 M€ au 30 septembre, contre 17,2 M€ fin 2025. Le financement de 7 M€ annoncé le 20 octobre repousse l'horizon de trésorerie au T1 2028, et les avancées de BC Lispro en Chine (demande d'autorisation en cours de finalisation) soutiennent le titre vers 4,67 €. À surveiller : la dilution, la dépendance au paiement d'étape de 20 M$ et le calendrier réglementaire chinois."
-        },
-        {
-          "code": "VIL",
-          "valeur": "VIEL",
-          "tendance": "Hausse",
-          "score": 4,
-          "commentaire": "Les filiales opérationnelles dépassent le milliard d'euros de chiffre d'affaires sur 9 mois (1 020 M€, plus de 8 % de croissance, publié le 12/11). Au S1 2026, le résultat net part du groupe progresse de 11,6 % (77,3 M€) pour un chiffre d'affaires de 696 M€ (+6,5 %), ce qui justifie la tendance haussière vers 20,20 €. À surveiller : l'effet de change qui pèse sur la croissance publiée et le caractère cyclique des marchés financiers dont dépend l'activité."
-        },
-        {
-          "code": "AI",
-          "valeur": "AIR LIQUIDE",
-          "tendance": "Hausse",
-          "score": 4,
-          "commentaire": "Chiffre d'affaires du T3 2026 de 7,26 Md€ (+3 % en comparable), au-dessus du consensus de 7,08 Md€, avec une accélération des volumes portée par l'Electronique et l'Industriel Marchand. Les objectifs 2026 sont confirmés (+100 points de base de marge hors énergie), ce qui explique la progression régulière vers 193 €. À surveiller : l'Ingénierie & Technologies en recul de 14 % et une valorisation déjà exigeante pour un titre défensif."
-        },
-        {
-          "code": "AF",
-          "valeur": "AIR FRANCE-KLM",
-          "tendance": "Hausse",
-          "score": 4,
-          "commentaire": "Le 5 novembre, le titre a bondi de plus de 13 % en séance après un T3 2026 très au-dessus des attentes : résultat d'exploitation ajusté de 1,35 Md€ (+10 %), chiffre d'affaires de 9,9 Md€ et résultat net part du groupe de 908 M€ (+24 %, consensus à 519 M€). Le cours est ainsi à 14,35 €, avec un levier maintenu à 1,6x. À surveiller : la facture carburant, relevée à 9,2 Md$ pour 2026, la dette nette de 8,76 Md€ et un mouvement de rebond déjà bien avancé."
-        },
-        {
-          "code": "DKUPL",
-          "valeur": "DEKUPLE",
-          "tendance": "Neutre",
-          "score": 3,
-          "commentaire": "Au S1 2026 (publié le 31 août), chiffre d'affaires de 121,9 M€ (+3,9 %) et marge nette de 90,3 M€ (+2,2 %), avec un international dynamique (+24 % en organique) mais une France en recul de 2 %. Le titre à 22,50 € profite du plan Ambition 2030 et de l'acquisition de Subko & Co en Pologne. À surveiller : la revue stratégique de l'activité Assurance et le fait que les données de résultat net et de dette ne figurent pas dans les éléments vérifiés."
-        },
-        {
-          "code": "CS",
-          "valeur": "AXA",
-          "tendance": "Neutre",
-          "score": 3,
-          "commentaire": "Selon les titres de presse du 29 et 30 octobre 2026, le chiffre d'affaires progresse de 5 % sur 9 mois et les objectifs 2026 sont confirmés, malgré un recul du ratio de solvabilité. Le titre autour de 47,10 € reste dans une hausse régulière de valeur défensive, mais je n'ai pas pu lire le détail des chiffres. À surveiller : le niveau du ratio de solvabilité, la sinistralité climatique et l'évolution des taux."
-        },
-        {
-          "code": "ENGI",
-          "valeur": "ENGIE",
-          "tendance": "Hausse",
-          "score": 4,
-          "commentaire": "Le 5 novembre, Engie annonce un EBIT hors nucléaire de 7,0 Md€ sur 9 mois (contre 6,3 Md€), avec 452 M€ issus d'UK Power Networks, et un chiffre d'affaires de 54,3 Md€ (+2,9 %). Le groupe vise désormais le haut de ses fourchettes 2026 (EBIT hors nucléaire de 9,2 à 10,2 Md€, résultat net récurrent de 4,9 à 5,5 Md€), ce qui soutient le cours à 25,28 €. À surveiller : la chute d'environ 4 Md€ du cash-flow opérationnel (besoin en fonds de roulement) et la normalisation des prix de l'énergie."
-        },
-        {
-          "code": "IDIP",
-          "valeur": "IDI",
-          "tendance": "Neutre",
-          "score": 3,
-          "commentaire": "Au S1 2026, l'ANR par action ressort à 101,90 € (+8,2 % depuis fin 2025) et le résultat net part du groupe à 57,1 M€ (14,8 M€ un an plus tôt), pour un cours de 69,80 € qui reste très décoté (environ 31 %). Le titre est dans le bloc par sa tendance et ses volumes, et la vente de CFDP à AG2R La Mondiale est visée d'ici fin d'année. À surveiller : la publication du T3 attendue le 13 novembre, l'accord de l'ACPR sur CFDP et la volatilité d'un résultat tiré par les plus-values."
         }
       ]
     }
