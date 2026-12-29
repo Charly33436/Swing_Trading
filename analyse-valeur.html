@@ -86,6 +86,8 @@ body{margin:0;background:var(--color-bg);color:var(--color-fg);font-family:var(-
 .sg-tag.sg-warn { color: var(--color-warn); }
 .sg-foot { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); display: flex; flex-direction: column; gap: 4px; }
 #sg h1 { overflow-wrap: anywhere; font-size: clamp(22px, 7vw, 30px); }
+
+.sg-sec[hidden],.sg-card[hidden]{display:none!important}
 </style></head>
 <body><div id="dash-root">
 <div id="sg">
@@ -281,7 +283,7 @@ const $ = (s) => document.querySelector(s);
           + (ov && om ? ' Sa marge opérationnelle courante est de ' + pct(ov.marge_roc, 1, false) + ' (médiane : ' + pct(om.marge_roc, 1, false) + ') et sa croissance organique de ' + pct(ov.croiss_org, 1, false) + ' (médiane : ' + pct(om.croiss_org, 1, false) + ').' : '');
       } else {
         const per = fiche.find((r) => r.cle === 'per_n');
-        valo = per && per.valeur != null ? 'PER de ' + code + ' : ' + nf(per.valeur, 1) + '. Le classeur Comparables n’est pas chargé : ajoutez --comparables au script pour afficher les multiples face aux pairs.' : 'Aucun BNPA ni PER n’est renseigné pour ' + code + ' dans le classeur, et le classeur Comparables n’est pas chargé.';
+        valo = per && per.valeur != null ? 'PER de ' + code + ' : ' + nf(per.valeur, 1) + ((q) => (q && q.valeur != null ? ' sur le BNPA de l’année et ' + nf(q.valeur, 1) + ' sur celui de l’année suivante' : ''))(fiche.find((r) => r.cle === 'per_n1')) + '. Analyse sans société de comparaison.' : 'Aucun BNPA ni PER n’est renseigné pour ' + code + ' dans le classeur.';
       }
       // signaux techniques
       let signal;
@@ -783,8 +785,21 @@ const $ = (s) => document.querySelector(s);
     });
   }
 
+  // ---------- Titres et cartes quand aucune valeur de comparaison n'est fournie
+  function adapte() {
+    const avecPairs = (S('pairs') || []).some((r) => r.groupe === 'pair'), avecComp = (S('comp_oper') || []).length > 0;
+    const card = $('#sg-compc') && $('#sg-compc').closest('.sg-card'); if (card) card.hidden = !avecComp;
+    const T = [['#sg-relatif h2', 'Face au CAC 40 et à son univers'], ['#sg-flocon h3', 'Profil de la valeur'], ['#sg-valo h2', 'Valorisation et univers'],
+      ['#sg-valo header .sg-note', 'Chaque point est une valeur de la feuille Alphabetique ; la valeur étudiée est nommée, le trait marque la médiane.'],
+      ['#sg-points .sg-card:nth-child(1) h3', 'Face à son univers'], ['#sg-points .sg-card:nth-child(3) h3', 'Position dans son univers'], ['#sg-points .sg-card:nth-child(4) h3', 'Niveau de valorisation'],
+      ['#sg-fp header .sg-note', 'Synthèse tirée des notes du flocon.']];
+    T.forEach(([sel, txt]) => { const e = $(sel); if (!e) return; if (e.dataset.orig == null) e.dataset.orig = e.textContent; e.textContent = avecPairs ? e.dataset.orig : txt; });
+    const nm = $('#sg-mois') && $('#sg-mois').parentElement.querySelector('.sg-note');
+    if (nm && nm.firstChild) nm.firstChild.nodeValue = avecPairs ? 'La valeur, ses pairs, les médianes des univers et la médiane des ' : 'La valeur, la médiane de son univers et la médiane des ';
+  }
+
   dash.onData(() => {
-    fillMarks();
+    fillMarks(); adapte();
     drawPerf(); drawCandles(); drawRel(); drawMois(); drawRsi(); drawBnpa(); drawFlocon(); drawCompChart(); drawTech(); drawTables(); drawComp(); drawPio(); drawPoints();
   });
 </script>
