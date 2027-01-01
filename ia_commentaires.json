@@ -1,5 +1,80 @@
 {
   "blocs": {
+    "Etoiles": {
+      "date": "31/12/2026",
+      "items": [
+        {
+          "code": "ATEME",
+          "valeur": "Ateme",
+          "tendance": "Hausse",
+          "score": 4,
+          "commentaire": "Ateme termine 2026 à 15,50 €, près de ses plus hauts depuis 2021, après un chiffre d'affaires du T3 de 24,6 M€ (+18 %), le choix de TF1 pour TF1+ (25/11) et un partenariat avec Lenovo dans le sport (08/12). La valeur figure parmi les Etoiles grâce à une dynamique commerciale solide et des revenus récurrents en progression. À surveiller : le chiffre d'affaires annuel 2026 et la tenue du seuil de 15 €."
+        },
+        {
+          "code": "RF",
+          "valeur": "Eurazeo",
+          "tendance": "Neutre",
+          "score": 2,
+          "commentaire": "Eurazeo a chuté d'environ 11 % le 23/12 (47,32 €) après avoir annoncé une baisse de 7 à 9 % de la valeur de son portefeuille en 2026, avant de remonter à 50,55 € fin décembre. La collecte attendue dépasse 4,6 Md€ et l'acquisition de Secomea a été signée le 22/12, mais la décote sur l'actif net reste sous pression. À surveiller : les résultats annuels du 10 mars 2027 et le montant définitif de la dépréciation."
+        },
+        {
+          "code": "SFPI",
+          "valeur": "Groupe SFPI",
+          "tendance": "Hausse",
+          "score": 3,
+          "commentaire": "Groupe SFPI a publié un chiffre d'affaires semestriel de 316,1 M€ (+3,3 %) et un résultat net de 7,3 M€ contre 0,1 M€ un an plus tôt, avec une trésorerie nette de 120,8 M€. Le titre (2,12 €) est dans les Etoiles pour ce redressement de rentabilité et un bilan très liquide ; l'évolution récente du cours n'a pas pu être vérifiée en détail. À surveiller : l'atteinte de l'objectif d'environ 640 M€ de chiffre d'affaires 2026."
+        },
+        {
+          "code": "LIN",
+          "valeur": "Linedata",
+          "tendance": "Hausse",
+          "score": 3,
+          "commentaire": "Linedata a renoué avec la croissance au T3 2026 (+8,8 % en organique) après un premier semestre pénalisé par la cyberattaque d'août 2025, pour 121,4 M€ de chiffre d'affaires sur neuf mois. Le titre (51,40 €) est retenu pour cette reprise et des revenus récurrents qui pèsent 80 % de l'activité ; aucun objectif annuel chiffré n'a été donné. À surveiller : le chiffre d'affaires annuel publié le 28 janvier 2027."
+        },
+        {
+          "code": "ATE",
+          "valeur": "Alten",
+          "tendance": "Hausse",
+          "score": 4,
+          "commentaire": "Alten clôture l'année à 99,65 €, au plus haut sur un an, après avoir relevé ses objectifs 2026 pour la troisième fois en octobre (CA T3 de 1 055 M€, +6,4 %). La valeur est dans les Etoiles pour sa tendance haussière installée, le titre ayant franchi la résistance des 93 € mi-décembre. À surveiller : le seuil des 100 €, les cessions de titres par des dirigeants fin décembre et le chiffre d'affaires annuel."
+        },
+        {
+          "code": "MRN",
+          "valeur": "Mersen",
+          "tendance": "Hausse",
+          "score": 4,
+          "commentaire": "Mersen (41,60 €) affiche environ +80 % sur un an et a relevé en octobre, pour la deuxième fois, son objectif de croissance organique 2026 à 6,5-7,5 %, porté par les data centers, les batteries (ACC) et le ferroviaire. Le titre est retenu pour ce momentum et la reprise de la zone des 40 € fin décembre. À surveiller : la résistance vers 44-45 € et le chiffre d'affaires annuel du 27 janvier 2027."
+        },
+        {
+          "code": "BGO",
+          "valeur": "Belgrano",
+          "tendance": "Neutre",
+          "score": 3,
+          "commentaire": "Belgrano (ex-Compagnie Chargeurs Invest) a déposé fin novembre un projet d'OPRA auprès de l'AMF et a perdu plus de 30 % depuis janvier avant de rebondir à 7,76 € fin décembre. Les ventes du T3 ont progressé de 6,5 %, mais les modalités précises de l'OPRA n'ont pas été vérifiées ici. À surveiller : le calendrier et le prix de l'OPRA, puis les résultats annuels attendus mi-février."
+        },
+        {
+          "code": "AUB",
+          "valeur": "Aubay",
+          "tendance": "Neutre",
+          "score": 2,
+          "commentaire": "Aubay cote 78 € après l'annonce le 17/12 d'un projet d'OPA amicale de CGI à 80 € en numéraire, soit une prime de 42,6 %, avec des engagements d'apport portant sur environ 44,3 % du capital. Sa présence dans les Etoiles reflète le bond lié à l'offre, mais le potentiel est désormais plafonné à environ 2,5 %. À surveiller : le dépôt de l'offre, l'avis de l'expert indépendant et le calendrier de l'AMF."
+        },
+        {
+          "code": "QDT",
+          "valeur": "Quadient",
+          "tendance": "Hausse",
+          "score": 3,
+          "commentaire": "Quadient a publié le 01/12 un chiffre d'affaires du T3 de 219 M€ (-3,2 % en organique) mais a confirmé ses objectifs 2026 et encaissé 65 M€ de la cession des consignes au Royaume-Uni. Le titre remonte à 16,72 € (environ +15 % depuis janvier) grâce au numérique et à une valorisation modeste. À surveiller : le déclin du courrier et la croissance de l'ARR du Digital aux résultats annuels."
+        },
+        {
+          "code": "INF",
+          "valeur": "Infotel",
+          "tendance": "Hausse",
+          "score": 4,
+          "commentaire": "Infotel (50,20 €) accélère, avec un chiffre d'affaires du T3 de 77,9 M€ (+11,3 %), et a vu Invest Securities initier la couverture à l'achat (objectif 55 €) le 03/12. L'OPA de CGI sur Aubay a relancé les ESN, et la trésorerie nette d'environ 106 M€ soutient l'intérêt spéculatif. À surveiller : la résistance vers 51 € et le chiffre d'affaires annuel 2026."
+        }
+      ]
+    },
     "Les valeurs qui montent": {
       "date": "24/12/2026",
       "items": [
@@ -150,7 +225,7 @@
         }
       ]
     },
-    "Etoiles": {
+    "Etoiles (11/12)": {
       "date": "11/12/2026",
       "items": [
         {
@@ -372,53 +447,6 @@
           "tendance": "Neutre",
           "score": 3,
           "commentaire": "STMicroelectronics a publié le 29/10 un chiffre d'affaires de 3,76 Md$ au 3e trimestre (+17,9 %), mais l'action a cédé environ 14 % en trois mois dans une correction des semi-conducteurs et des valeurs liées à l'IA, et Morgan Stanley a ramené son objectif de 65 à 55 € en restant à surpondérer ; à 37,15 € dans le fichier, le titre rebondit près du support de 37,07 €. À surveiller : la tenue de ce support, la journée investisseurs du 18/11 et les résultats du 4e trimestre le 28/01/2027."
-        }
-      ]
-    },
-    "Les valeurs qui montent (20/11)": {
-      "date": "20/11/2026",
-      "items": [
-        {
-          "code": "SDG",
-          "valeur": "Synergie",
-          "tendance": "Hausse",
-          "score": 4,
-          "commentaire": "Chiffre d'affaires du T3 2026 de 917,2 M€ (+11,2 %, mais seulement +2,4 % à périmètre et change constants), tiré par l'international (+19 %) et les acquisitions en Suisse et au Canada, la France reculant de 1,2 %. Le titre est à 33,70 € au 20/11, en hausse de 8 % sur la séance et de 21 % sur cinq jours, ce qui explique sa présence dans le bloc. À surveiller : la croissance organique faible et la France atone, alors que le groupe cite des incertitudes économiques et géopolitiques persistantes."
-        },
-        {
-          "code": "SRP",
-          "valeur": "SRP Groupe",
-          "tendance": "Neutre",
-          "score": 2,
-          "commentaire": "Le chiffre d'affaires net du T3 2026 est de 102,7 M€ (+0,7 % à périmètre comparable) après -6 % au T1 et -12 % au T2, soit un premier retour à la croissance, tandis que les volumes d'affaires restent en baisse (-3,3 %). Le cours est autour de 0,94 €, ce qui en fait une valeur très spéculative, et la direction qualifie elle-même l'amélioration de fragile. À surveiller : la chute des acheteurs actifs (-19,8 % sur neuf mois), les catégories Maison et Beauté en fort recul et le risque de non-respect d'un covenant bancaire évoqué le 23/09."
-        },
-        {
-          "code": "EXA",
-          "valeur": "Exail Technologies",
-          "tendance": "Hausse",
-          "score": 4,
-          "commentaire": "Chiffre d'affaires du T3 2026 de 121 M€ (+21 % en organique), 396 M€ sur neuf mois (+25 % en organique), et objectifs 2026 confirmés (croissance à deux chiffres, EBITDA courant progressant plus vite que le chiffre d'affaires). Le cours est de 125,80 € dans le fichier, quasiment au niveau de la clôture du 14/10 (125,5 €) après la publication, la dynamique opérationnelle justifiant sa place dans le bloc. À surveiller : le carnet de commandes à 1 001 M€ (-7 % sur un an) et des prises de commandes sur neuf mois en baisse de 53 % à cause du contrat de 400 M€ signé en 2025."
-        },
-        {
-          "code": "IMDA",
-          "valeur": "Immobilière Dassault",
-          "tendance": "Neutre",
-          "score": 3,
-          "commentaire": "Revenus locatifs de 26,9 M€ sur neuf mois (+5,6 %) grâce à l'immeuble du 88 rue de Rivoli acquis fin juillet 2025, mais -3,5 % à périmètre constant et -0,6 % au T3. Le titre cote 41,50 € au 20/11 (+2,5 % sur la séance), ce qui le place dans le bloc. À surveiller : le taux d'occupation tombé à 92,48 % (94,18 % fin juin) après le départ d'un locataire de bureaux, et les revenus annuels attendus le 01/02/2027."
-        },
-        {
-          "code": "ODET",
-          "valeur": "Compagnie de l'Odet",
-          "tendance": "Neutre",
-          "score": 3,
-          "commentaire": "Chiffre d'affaires du T3 2026 de 936 M€ (+53 % à périmètre et change constants) et de 2 580 M€ sur neuf mois (+21 %), porté par Bolloré Energy dont la hausse des prix pétroliers compense un recul des volumes de 9 %. Le cours est de 1 022 € dans le fichier, après le dividende exceptionnel de 380 € par action versé le 29/09 et un bénéfice du premier semestre en baisse à 54 M€. À surveiller : le pourvoi en cassation de CIAM Fund sur le dossier Vivendi et la poursuite des rachats d'actions Bolloré SE (114 millions de titres depuis janvier), qui pèsent sur la trésorerie."
-        },
-        {
-          "code": "ORIA",
-          "valeur": "Fiducial Real Estate",
-          "tendance": "Neutre",
-          "score": 2,
-          "commentaire": "Chiffre d'affaires de 68,1 M€ sur neuf mois de l'exercice (+3,7 %), avec un T3 quasi stable (+0,6 % à 23,0 M€) et un objectif annuel de 89 à 90 M€ ; la hausse vient des loyers (+2,4 %) et de nouvelles mises en service. Le cours est de 159 € dans le fichier, mais je n'ai pas trouvé d'actualité récente expliquant son mouvement ni de donnée sur sa dernière variation. À surveiller : les investisseurs immobiliers restant attentistes et les résultats annuels de l'exercice clos au 30/09."
         }
       ]
     }
